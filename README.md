@@ -1,3 +1,8 @@
+# Hi! I'm Oktavian Luthfi
+
+<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/cd6b24f7-9a8f-4d91-861c-25734901fe12" />
+
+
 # 💫 About Me:
 I’m a Business Information Systems undergraduate with hands-on experience in requirements gathering, system documentation, project coordination, and front-end development. Capable of translating stakeholder needs into system requirements, coordinating cross-functional activities, and supporting application testing and implementation. Seeking an IT internship to contribute to the analysis, development, and delivery of practical technology solutions.
 
@@ -17,5 +22,17 @@ I’m a Business Information Systems undergraduate with hands-on experience in r
 
 ---
 [![](https://komarev.com/ghpvc/?username=oktaluthfi&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<img data-importer="snake" src="https://raw.githubusercontent.com/oktaluthfi/oktaluthfi/snake-output/snake.svg" alt="Snake animation" />
+
+### Play With Me
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oktaluthfi/oktaluthfi/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oktaluthfi/oktaluthfi/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/oktaluthfi/oktaluthfi/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+###
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
