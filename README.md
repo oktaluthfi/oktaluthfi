@@ -23,16 +23,4 @@ I’m a Business Information Systems undergraduate with hands-on experience in r
 ---
 [![](https://komarev.com/ghpvc/?username=oktaluthfi&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/oktaluthfi/oktaluthfi/snake-output/snake.svg" alt="Snake animation" />
-
-### Play With Me
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oktaluthfi/oktaluthfi/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oktaluthfi/oktaluthfi/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/oktaluthfi/oktaluthfi/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
-
-###
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
