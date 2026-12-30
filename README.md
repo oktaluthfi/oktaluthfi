@@ -4,7 +4,7 @@
 
 
 # 💫 About Me:
-I’m a Business Information Systems undergraduate with hands-on experience in requirements gathering, system documentation, project coordination, and front-end development. Capable of translating stakeholder needs into system requirements, coordinating cross-functional activities, and supporting application testing and implementation. Seeking an IT internship to contribute to the analysis, development, and delivery of practical technology solutions.
+I’m a Business Information Systems undergraduate with hands-on experience in requirements gathering, system documentation, project coordination, and front-end development. Capable of translating stakeholder needs into system requirements, coordinating cross-functional activities, and supporting application testing and implementation.
 
 
 ## 🌐 Socials:
